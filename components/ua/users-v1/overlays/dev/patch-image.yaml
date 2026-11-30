@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: user-office-web-service
-          image: ghcr.io/isisbusapps/user-office-web-service@sha256:c7ff5ddde953330bb5db2c2c32326105ffb79b8ef130774e5422a271296e4fc6
+          image: ghcr.io/isisbusapps/user-office-web-service@sha256:81e85d6d85cfce47dde9ce7b55d85b571cb93b658f51b6042019e945ae29ef99
           ports:
             - containerPort: 7005
           env:

@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: mailchimp-webhooks
-          image: ghcr.io/isisbusapps/mailchimp-webhooks@sha256:bb2b51ac934107e426ad9ba7488240da90b50e59e7c9aafdc6161247b676330a
+          image: ghcr.io/isisbusapps/mailchimp-webhooks@sha256:9c0c50b338c4f3c4d76c05e37a44e3217b149a3cef65f366657293015179d7fd
           ports:
             - containerPort: 7005
           env:

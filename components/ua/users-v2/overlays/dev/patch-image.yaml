@@ -40,7 +40,7 @@ spec:
             name: users-db-updater-config
       containers:
         - name: user-office-web-service
-          image: ghcr.io/isisbusapps/user-office-web-service@sha256:06a7fc037b45de0dffd24724b9f4e3d3652e35f8e29d3c208c12af1de757cc11
+          image: ghcr.io/isisbusapps/user-office-web-service@sha256:d911f1fffc235543a57f91cb5eb94fc747f777f5fdc2ce4c240770a664988cab
           ports:
             - containerPort: 7005
           env:

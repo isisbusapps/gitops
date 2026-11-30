@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: user-claims-backend
-          image: ghcr.io/isisbusapps/user-claims-backend@sha256:f8a7cfdfaad4fbcd204ec5f1d9bee80034bc70454fb782da130a5dc502056f7c
+          image: ghcr.io/isisbusapps/user-claims-backend@sha256:ec5c1c77bfd63d8c4d42a7a79c607342df0d8eb1711354c0b60852d485ed0c06

@@ -44,6 +44,9 @@ spec:
             - name: config
               mountPath: "/deployments/config/"
               readOnly: true
+            - name: cacerts
+              mountPath: "/deployments/cacerts.jks"
+              subPath: "cacerts.jks"
           envFrom:
             - secretRef:
                 name: auth-service
@@ -56,3 +59,6 @@ spec:
         - name: config
           configMap:
             name: auth-service-config
+        - name: cacerts
+          secret:
+            secretName: uows-cacerts

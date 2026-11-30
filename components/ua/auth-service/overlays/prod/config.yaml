@@ -14,18 +14,6 @@ data:
     #JWT config
     jwt.issuer=auth-service-quarkus
     smallrye.jwt.sign.key.location=private.key
-    #8hrs in seconds
-    jwt.expiration-seconds=28800
-
-    #Session config
-    #1hr in seconds
-    session.user-expiration-seconds=3600
-    #4hrs in seconds
-    session.user-office-expiration-seconds=14400
-    #8hrs in seconds
-    session.admin-expiration-seconds=28800
-    #8hrs in seconds
-    session.super-admin-expiration-seconds=28800
 
     #Observabilityquarkus dev
     quarkus.otel.sdk.disabled=true

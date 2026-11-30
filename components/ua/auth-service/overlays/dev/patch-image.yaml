@@ -10,6 +10,9 @@ spec:
           image: ghcr.io/isisbusapps/auth-service@sha256:bdc3f1a5e073512acbc976f3b54bbe5372f45d31d381f99e8ebd2448cae683e2
           ports:
             - containerPort: 5005
+          env:
+            - name: JAVA_TOOL_OPTIONS
+              value: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005 -Djavax.net.ssl.trustStore=/deployments/cacerts.jks
           envFrom:
             - secretRef:
                 name: auth-service

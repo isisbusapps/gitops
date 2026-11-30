@@ -9,3 +9,6 @@ spec:
         - name: auth-service
           # version: 1.7.1
           image: ghcr.io/isisbusapps/auth-service@sha256:c7bf4fe41f8f58657e1e747ccd3493456aa125fa87768cf2ef1b5a3d04cdaee0
+          env:
+            - name: JAVA_TOOL_OPTIONS
+              value: -Djavax.net.ssl.trustStore=/deployments/cacerts.jks

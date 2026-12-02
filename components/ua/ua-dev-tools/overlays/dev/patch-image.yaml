@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: ua-dev-tools
-          image: ghcr.io/isisbusapps/ua-dev-tools@sha256:1ac22cdce6c33e1dd34d4cd35fe0c1b038714c21f1918f6ccb69c9557e7fcaa4
+          image: ghcr.io/isisbusapps/ua-dev-tools@sha256:652d6dbe38c4af5c984118d6e24d3cfcd6c6ad2cd68758e02818bf6899cd3e74
           envFrom:
             - configMapRef:
                 name: ua-dev-tools

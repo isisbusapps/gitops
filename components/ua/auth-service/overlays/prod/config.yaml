@@ -14,6 +14,13 @@ data:
     # How long DateProvider reuses its database clock latency measurement
     DATABASE_SERVER_LATENCY_EXPIRY_MINS=60
 
+    # Login lockout and account-locked email settings (required, no default)
+    LOGIN_FAILED_LOGINS_ALLOWED=6
+    LOGIN_LOCKING_TIME_MINS=15
+    LOGIN_USER_OFFICE_EMAIL=isisuo@stfc.ac.uk
+    LOGIN_LOCKING_EMAIL_TO=fase-support@stfc.ac.uk
+    LOGIN_LOCKING_EMAIL_FROM=isisuo@stfc.ac.uk
+
     #JWT config
     jwt.issuer=auth-service-quarkus
     smallrye.jwt.sign.key.location=private.key

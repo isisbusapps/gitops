@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: authenticate-frontend
-          image: ghcr.io/isisbusapps/authenticate-frontend@sha256:644cd0fcd1e6a761fc4509ebcee954bf92254fe06eb451cf69226163ae204cce
+          image: ghcr.io/isisbusapps/authenticate-frontend@sha256:e9c883fe65bc05c717e16af5096c623df79d5834558ad1a107330591389591fe
           volumeMounts:
             - mountPath: /front_end/config/allowed-redirects.json
               name: allowed-redirects

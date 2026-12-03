@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: request-consumables
-          image: ghcr.io/isisbusapps/request-consumables@sha256:9d42a0c3a647a6f95de619465f48227c3988db85031320ae677f2aa142d739c5
+          image: ghcr.io/isisbusapps/request-consumables@sha256:359befdcf36c946592a5c494b73aa4c8f3f0d7b0909a6718a9498c9ba7c5aadb
           env:
             - name: NODE_ENV
               value: development

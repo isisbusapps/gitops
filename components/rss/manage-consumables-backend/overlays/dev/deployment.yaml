@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: manage-consumables-backend
-          image: "ghcr.io/isisbusapps/manage-consumables-backend@sha256:03c9767ec8ed7edfdf58affc9065273cbc0de93727b3d542c3231be5996b5d18"
+          image: "ghcr.io/isisbusapps/manage-consumables-backend@sha256:87e2af0cd4c7a228bd4c94995d61775a2536e36a3412ad8e6bf07f5c239f6031"
           env:
             - name: TARGET_CLUSTER
               value: "DEV"

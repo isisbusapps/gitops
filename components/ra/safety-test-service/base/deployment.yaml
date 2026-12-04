@@ -16,7 +16,7 @@ spec:
                 name: safety-test-service
           readinessProbe:
             httpGet:
-              path: /safety-test-service/q/health/ready
+              path: /q/health/ready
               port: 8080
             initialDelaySeconds: 10
             periodSeconds: 5

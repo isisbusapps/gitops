@@ -11,7 +11,7 @@ spec:
     spec:
       containers:
         - name: proposal-factory
-          image: ghcr.io/userofficeproject/user-office-factory@sha256:9fe1a7ecaeeec5c97074323712e4672ca13ef93ff37997e4a1565bdea7e7c100
+          image: ghcr.io/userofficeproject/user-office-factory@sha256:795e41339acae90e358c5064e18d263d0ef2994278676b825b6d2efb60ebdfd8
           env:
             - name: NODE_ENV
               value: development

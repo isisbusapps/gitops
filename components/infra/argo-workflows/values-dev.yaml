@@ -27,10 +27,9 @@ server:
     # Must match redirectURIs in the Dex staticClients entry exactly
     redirectUrl: https://devargoworkflows.developers.facilities.rl.ac.uk/oauth2/callback
 
-# Names starting with dev-v3-argo-workflows-install come from the Helm release name,
-# which is the ArgoCD Application name. Change them together if the Application is renamed.
 extraObjects:
-  # Expose the UI through the shared dev-v3 Envoy Gateway (TLS terminated at the Gateway).
+  # Expose the UI through the dev-proxmox Gateway (TLS terminated at the Gateway).
+  # "https" is its listener for *.developers.facilities.rl.ac.uk.
   - apiVersion: gateway.networking.k8s.io/v1
     kind: HTTPRoute
     metadata:
@@ -40,7 +39,7 @@ extraObjects:
       parentRefs:
         - name: envoy-gateway
           namespace: envoy-gateway-system
-          sectionName: https-developers
+          sectionName: https
       hostnames:
         - devargoworkflows.developers.facilities.rl.ac.uk
       rules:
@@ -49,7 +48,7 @@ extraObjects:
                 type: PathPrefix
                 value: /
           backendRefs:
-            - name: dev-v3-argo-workflows-install-server
+            - name: '{{ include "argo-workflows.server.fullname" . }}'
               port: 2746
 
   # SSO RBAC: every user Dex lets in (the developers LDAP group) acts as this ServiceAccount.
@@ -72,7 +71,8 @@ extraObjects:
         kubernetes.io/service-account.name: argo-sso-developer
     type: kubernetes.io/service-account-token
 
-  # What SSO users may do: edit workflows in cron-jobs only from argo-workflows helm installation. No cluster-wide access.
+  # What SSO users may do: edit workflows in cron-jobs only, using the chart's -edit ClusterRole
+  # through a namespaced RoleBinding. No cluster-wide access.
   - apiVersion: rbac.authorization.k8s.io/v1
     kind: RoleBinding
     metadata:
@@ -81,7 +81,7 @@ extraObjects:
     roleRef:
       apiGroup: rbac.authorization.k8s.io
       kind: ClusterRole
-      name: dev-v3-argo-workflows-install-edit
+      name: '{{ include "argo-workflows.fullname" . }}-edit'
     subjects:
       - kind: ServiceAccount
         name: argo-sso-developer

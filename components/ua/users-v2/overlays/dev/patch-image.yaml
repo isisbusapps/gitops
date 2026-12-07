@@ -7,7 +7,7 @@ spec:
     spec:
       initContainers:
         - name: db-updater
-          image: ghcr.io/isisbusapps/users-db-updater@sha256:d43b5254317724c33ea51e85ac926a004a2967bbd35f769da4c3f64c4810738d
+          image: ghcr.io/isisbusapps/users-db-updater@sha256:9d38656610424acd7ee752df480aba192efcc1e18cba6bf585c7c3f57424fcc9
           args: ["update"]
           env:
             - name: LIQUIBASE_COMMAND_URL

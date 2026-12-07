@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: manage-consumables-frontend
-          image: "ghcr.io/isisbusapps/manage-consumables-frontend@sha256:50d0b744a83a15be4cc3057adfdf18b477549a68c8d91009252a00dc4c7b0677"
+          image: "ghcr.io/isisbusapps/manage-consumables-frontend@sha256:35994e08594f96033a2c5a9cf3e5685811c5718c5faa561355113fa08d5391ab"

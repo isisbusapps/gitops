@@ -12,9 +12,9 @@ spec:
   generators:
     - list:
         elements:
-          - name: dev-v3
           - name: dev-proxmox
-          - name: dev-fallback
+          # will come back to this cluster when HA starts
+          # - name: dev-fallback
   ignoreApplicationDifferences:
     - jsonPointers:
         - /spec/syncPolicy

@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: health-check-service
-          image: ghcr.io/isisbusapps/health-check-service@sha256:5a542465e960f9387057ad39fd9cc07a48b2372e159c5f0882c238f229b4ffe7
+          image: ghcr.io/isisbusapps/health-check-service@sha256:eaa773f1836602883be80ac3de14b022e1bd1d4515eafa9d9b7e126f179ba4a3
   selector:
     matchLabels:
       app: health-check-service

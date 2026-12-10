@@ -8,7 +8,7 @@ spec:
       containers:
         - name: merge-user-tool
           # version: 1.3.0
-          image: ghcr.io/isisbusapps/merge-user-tool@sha256:cd9e665b0ada45ce2ae158aac0fb75c1ca68049a1faf632cf82e73012a8ebe41
+          image: ghcr.io/isisbusapps/merge-user-tool@sha256:74e7742b9c18a878ed56726c6c987ca964fd8b806872df0272908730ece39ced
           ports:
             - containerPort: 7005
           env:

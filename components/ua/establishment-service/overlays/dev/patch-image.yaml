@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: establishment-service
-          image: ghcr.io/isisbusapps/establishment-service@sha256:4dcb4cc5d32eff3ff9c9437a2c078ff56e96680eaacf4cd3a4a54f064eb09786
+          image: ghcr.io/isisbusapps/establishment-service@sha256:758bc03a2b2c8dd2bed23b0e02b17ba13953b61dedec7eececee3e47247a6258
           ports:
             - containerPort: 4019
           env:

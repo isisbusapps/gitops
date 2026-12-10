@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: auth-service
-          image: ghcr.io/isisbusapps/auth-service@sha256:bdc3f1a5e073512acbc976f3b54bbe5372f45d31d381f99e8ebd2448cae683e2
+          image: ghcr.io/isisbusapps/auth-service@sha256:23b76549f099b4e3498bdd42e66cfd3a9ebd3c5cfbff43aa2ba54df4b58c5bc7
           ports:
             - containerPort: 5005
           env:

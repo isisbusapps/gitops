@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: safety-test-service
-          image: ghcr.io/isisbusapps/safety-test-service@sha256:5ede8ccfb458b44a76dab48a8d22c54e6cb4fe73e12c0078e3d637dbed681b76
+          image: ghcr.io/isisbusapps/safety-test-service@sha256:b81ccf3c18f8f2e00011f2f7aa2492ba043496cd755bf6228cd7931f22539d16

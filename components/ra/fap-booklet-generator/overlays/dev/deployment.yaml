@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: fap-booklet-generator
-          image: ghcr.io/isisbusapps/fap-booklet-generator@sha256:a73336a26a2dcd7c14e8688fa7ae6c648db1304afbd4be23d4d9aad661900edd
+          image: ghcr.io/isisbusapps/fap-booklet-generator@sha256:a1f4550cb472f98a1c8fe0776b5cd58c5f070c7697423c7e36bed3343d544057

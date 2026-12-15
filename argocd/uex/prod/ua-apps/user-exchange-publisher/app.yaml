@@ -10,11 +10,11 @@ spec:
   - list:
       elements:
         # Names of clusters to deploy the app to
-        - name: prod-v5
-          path: prod-v5
+        - name: prod-v6
+          path: prod-v6
         # Uncomment if you want to deploy to prod-fallback
         #- name: prod-fallback
-        #  path: prod-v5
+        #  path: prod-v6
         - name: prod-proxmox
           path: prod-proxmox
   template:

@@ -1,4 +1,4 @@
-image_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-ora@sha256:6b5aaf587f32b0f953cb466bead99e6270c2cafdad0ff70aa83d4645814c87c8
+image_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-ora@sha256:008b8c029de22800ac5f0b48af3abf37135f49d0e2bff735f9476c29dfad82de
 image_duo_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-psql@sha256:f257ed53f3a1068d8f7707f6a362236ce3f34580b28e2e9ee06aa964a574f990
 clients:
   - name: users

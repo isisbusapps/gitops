@@ -7,7 +7,7 @@ spec:
     spec:
       initContainers:
         - name: db-updater
-          image: ghcr.io/isisbusapps/users-db-updater@sha256:f2567d23744cdee169eb0c7a8db297185cf703fa01120883052d1cd098210a76
+          image: ghcr.io/isisbusapps/users-db-updater@sha256:6693988e01206c355de7e8b37cd035b7ea8601fa948dbde76245e5bdf18d2825
           args: ["update"]
           env:
             - name: LIQUIBASE_COMMAND_URL
@@ -40,8 +40,8 @@ spec:
             name: users-db-updater-config
       containers:
         - name: user-office-web-service
-          # version: 2.8.3
-          image: ghcr.io/isisbusapps/user-office-web-service@sha256:b0edeafc6edd286bf317d92e621ba69d9ca3845000d6f18d31a6b7a51ed3db7e
+          # version: 2.9.0
+          image: ghcr.io/isisbusapps/user-office-web-service@sha256:71aac405672a246a9068eea7e73b80635a40a2fd4604d4b8a2e2be7cfa33fc7a
           env:
             - name: JAVA_TOOL_OPTIONS
               value: -Djavax.net.ssl.trustStore=/deployments/cacerts.jks

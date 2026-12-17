@@ -7,8 +7,8 @@ spec:
     spec:
       containers:
         - name: user-office-web-service
-          # version: 1.7.2
-          image: ghcr.io/isisbusapps/user-office-web-service@sha256:14cc91d5ceda24c734c9e3b7ecb6e0c33d16906b0ac106825686daf9d43ace65
+          # version: 1.8.1
+          image: ghcr.io/isisbusapps/user-office-web-service@sha256:0a04addb47cbd9e4d7b36ad97c2a6184315b720810e0dd48db4fc748fbf6f675
           env:
             - name: JAVA_TOOL_OPTIONS
               value: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=7005 -Djavax.net.ssl.trustStore=/deployments/cacerts.jks

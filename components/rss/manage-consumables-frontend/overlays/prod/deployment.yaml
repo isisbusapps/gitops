@@ -7,4 +7,4 @@ spec:
     spec:
       containers:
         - name: manage-consumables-frontend
-          image: ghcr.io/isisbusapps/manage-consumables-frontend:2.3.1
+          image: ghcr.io/isisbusapps/manage-consumables-frontend:2.3.2

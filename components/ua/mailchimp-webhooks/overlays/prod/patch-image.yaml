@@ -7,8 +7,8 @@ spec:
     spec:
       containers:
         - name: mailchimp-webhooks
-          # version: 4.0.1
-          image: ghcr.io/isisbusapps/mailchimp-webhooks@sha256:b72afdd6d5841314c60c44e99082c1e4f8cadc0db3c80fa562f48680fbff4438
+          # version: 4.1.0
+          image: ghcr.io/isisbusapps/mailchimp-webhooks@sha256:4b9a090109bc2108c1da40245d70b5b93c5fb940c42eaf96e1e866da085642f4
           env:
             - name: APP_ENV
               value: prod

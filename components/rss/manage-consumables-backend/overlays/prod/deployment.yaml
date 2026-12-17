@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: manage-consumables-backend
-          image: ghcr.io/isisbusapps/manage-consumables-backend:2.3.1
+          image: ghcr.io/isisbusapps/manage-consumables-backend:2.3.2
           env:
             - name: TARGET_CLUSTER
               value: "PROD"

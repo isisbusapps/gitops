@@ -1,4 +1,4 @@
-# Oracle version: uex-oracle-1.0.0
+# oracle version: uex-oracle-1.0.0
 image_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-ora@sha256:d18fa16a9dcbf47284bc085f5ae4dfdc9e2dca7e0bc53b546418c7330d7162bb
 # Plsql version: uex-oracle-1.0.0
 image_duo_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-psql@sha256:e30a6580f0e3f2cfc38575fad71b9320864fc8d55b8721be3638b58147200947

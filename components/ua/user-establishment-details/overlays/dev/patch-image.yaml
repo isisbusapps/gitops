@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: user-establishment-details
-          image: ghcr.io/isisbusapps/user-establishment-details@sha256:3c7deb0cabf83ae284b4f84bab3a7ed1c606961d0734034ac60bcf03c0d20f3e
+          image: ghcr.io/isisbusapps/user-establishment-details@sha256:be8e00126023acfc3451c497db71d10e6e8572814e55174181815bc2702dfe01
           envFrom:
             - configMapRef:
                 name: user-establishment-details

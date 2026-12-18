@@ -7,6 +7,6 @@ spec:
     spec:
       containers:
         - name: messages-service
-          image: ghcr.io/isisbusapps/messages-service@sha256:392baa00e56b29a3499dd0e205b932262949b7910f40d1bf9c94249e634e12af
+          image: ghcr.io/isisbusapps/messages-service@sha256:2bc930ca86654555262cb2d7e12a722f78f80c04abe06db8612ef6e025ac0b7a
           ports:
             - containerPort: 4013

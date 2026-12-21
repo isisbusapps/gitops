@@ -10,7 +10,7 @@ spec:
   - list:
       elements:
         # Names of clusters to deploy the app to
-        - name: prod-v5
+        - name: prod-v6
           storageClassName: csi-cinder
         
         - name: prod-fallback

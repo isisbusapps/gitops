@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: user-exchange-publisher
-          image: ghcr.io/isisbusapps/merge-user-tool/user-exchange-publisher@sha256:6c6822708efcef21294c95ff7abffa09e21fc579504e50623ad93f7adbb6b7b0
+          image: ghcr.io/isisbusapps/merge-user-tool/user-exchange-publisher@sha256:40808fd4c531532ddcd50765d5a726866bcd0e595a686ddbe084af725ee58b6a
       initContainers:
         - name: setup-h2-permissions
           image: ghcr.io/isisbusapps/merge-user-tool/user-exchange-publisher@sha256:d22d6b341d14459be889bdb87873bd6930d7fa375b7a19409bfc3e7250e03b8d

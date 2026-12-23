@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
         - name: schedule-service
-          image: ghcr.io/isisbusapps/schedule-service@sha256:d2358f95d22c3cde44238fdf6225b6b0113d25d1882dc420beb0ad60267bfb48
+          image: ghcr.io/isisbusapps/schedule-service@sha256:b12f8b0f89d52937d2930fb658a1badc4ff183814964fcb9f799636735f3636a
           ports:
             - containerPort: 7007
           env:

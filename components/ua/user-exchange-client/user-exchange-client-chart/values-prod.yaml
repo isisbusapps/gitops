@@ -1,5 +1,5 @@
-# oracle version: uex-oracle-1.0.0
-image_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-ora@sha256:d18fa16a9dcbf47284bc085f5ae4dfdc9e2dca7e0bc53b546418c7330d7162bb
+# oracle version: uex-oracle-1.1.0
+image_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-ora@sha256:c74076231913dfbddf6a7e0c4f77c0250bb632dd20e5bbc7dc8d01ee89a14b2e
 # postgres version: uex-psql-1.1.0
 image_duo_ref: ghcr.io/isisbusapps/merge-user-tool/user-exchange-client-psql@sha256:7b3c1da34b53b8f1ef48ac101a4e1a7a0dfb10d742630aa8c7145fcad57508f0
 clients:
